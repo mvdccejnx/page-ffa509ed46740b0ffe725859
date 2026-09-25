@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.xn--dlercloud-8d8px91p.com/sitemap.xml
